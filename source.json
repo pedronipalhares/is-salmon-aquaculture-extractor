@@ -1,0 +1,26 @@
+{
+  "name": "Iceland · Salmon aquaculture",
+  "hosts": [
+    "px.hagstofa.is"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "is_salmon_aquaculture",
+      "args": [
+        "--csv-only"
+      ],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "IS_SALMON_AQUACULTURE_ANNUAL.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "IS_SALMON_AQUACULTURE_ANNUAL.csv"
+      ]
+    }
+  ]
+}
